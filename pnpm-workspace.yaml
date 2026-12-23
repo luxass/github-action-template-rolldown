@@ -10,3 +10,17 @@ onlyBuiltDependencies:
 minimumReleaseAgeExclude:
   # Renovate security update: pnpm@11.8.0 || 11.11.0
   - pnpm@11.8.0 || 11.11.0
+
+catalogs:
+  runtime:
+    "@actions/core": 3.0.0
+
+  dev:
+    oxfmt: 0.83.0
+    oxlint: 1.98.0
+    oxlint-tsgolint: 7.1.2000
+    rolldown: 1.0.0-rc.9
+    typescript: 5.9.3
+
+  types:
+    "@types/node": 25.5.0
